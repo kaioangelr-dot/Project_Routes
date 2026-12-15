@@ -56,7 +56,10 @@
 .result-item.selected {
   background-color: #ebf1f6;
   border-color: #7a9ab8;
-  scale: 1.02;
+}
+
+.result-item:hover:not(.selected) {
+  background-color: #f7f9fb;
 }
 
 .footer {

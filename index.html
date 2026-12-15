@@ -10,8 +10,8 @@
     <div class="page-content">
       <div class="search-container">
         <h1 class="research-result" id="route"></h1>
-        <input class="search-input" type="text" id="search" placeholder="Digite o municipio" />
-        <ul class="results" id="results">
+        <input class="search-input" type="text" id="search" placeholder="Digite o municipio" aria-controls="results" aria-autocomplete="list" />
+        <ul class="results" id="results" role="listbox">
           <template id="result-template">
             <li class="result-item"></li>
           </template>
