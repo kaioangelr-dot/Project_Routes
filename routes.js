@@ -310,6 +310,7 @@ const vicosaBase = [
 const routes = [
   barbacenaBase,
   conselheiroLafaieteBase,
+  divinopolisBase,
   juizDeForaBase,
   leopoldinaBase,
   manhuacuBase,
