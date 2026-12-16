@@ -53,12 +53,15 @@
   border-radius: 4px;
   list-style: none;
   cursor: pointer;
-  transition: background-color 0.2s, border-color 0.2s;
+  transition:
+    background-color 0.2s,
+    border-color 0.2s;
 }
 
 .result-item.selected {
   background-color: #ebf1f6;
   border-color: #7a9ab8;
+  scale: 1.02;
 }
 
 .results {
@@ -83,4 +86,14 @@
   text-align: center;
   padding: 10px;
   text-align: start;
+}
+
+@media (max-width: 540px) {
+  .research-result {
+    font-size: 32px;
+  }
+
+  .result-item {
+    font-size: 18px;
+  }
 }

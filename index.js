@@ -16,9 +16,7 @@ function selectResult(li) {
   li.classList.add("selected");
   li.setAttribute("aria-selected", "true");
 
-  const routeEntry = Object.entries(routesName).find(([, municipalities]) =>
-    municipalities.includes(li.textContent),
-  );
+  const routeEntry = Object.entries(routesName).find(([, municipalities]) => municipalities.includes(li.textContent));
 
   route.textContent = routeEntry ? routeEntry[0] : "";
 }
@@ -32,6 +30,7 @@ function searchRoutes(query) {
       li.setAttribute("role", "option");
       li.setAttribute("aria-selected", "false");
       li.addEventListener("mouseenter", () => selectResult(li));
+      li.addEventListener("click", () => selectResult(li));
 
       results.appendChild(li);
     }
