@@ -9,7 +9,6 @@
 }
 
 .page-content {
-  min-height: 100vh;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   display: flex;
@@ -20,7 +19,7 @@
 .search-container {
   display: flex;
   width: 40%;
-  min-height: 100vh;
+  min-height: 90vh;
   padding-top: 80px;
   align-content: center;
   flex-direction: column;
