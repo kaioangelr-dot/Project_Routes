@@ -19,7 +19,7 @@
 .search-container {
   display: flex;
   width: 40%;
-  min-height: 88vh;
+  min-height: 82vh;
   padding-top: 80px;
   align-content: center;
   flex-direction: column;
